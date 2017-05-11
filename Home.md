@@ -1,39 +1,38 @@
-TÍTULO
+# TITULO
 
-NOME
-
+### NOME
 {Nome}
 
-DESCRIÇÃO
-
+### DESCRIÇÃO
 {Descrição}
 
-ATORES
+### ATORES
+1. {Ator 1}
+2. {Ator 2}
 
-{Ator 1}
-{Ator 2}
-PRÉ-CONDIÇÕES
+### PRÉ-CONDIÇÕES
+1. {Pré-Condição 1}
 
-{Pré-Condição 1}
-FLUXO PRINCIPAL
+### FLUXO PRINCIPAL
+1. {Passo 1}
+2. {Passo 2}
+3. {Passo 3}
 
-{Passo 1}
-{Passo 2}
-{Passo 3}
-FLUXOS ALTERNATIVOS
-
+### FLUXOS ALTERNATIVOS 
 ** (A1) Fluxo Alternativo **
+1. {Passo 1}
+2. {Passo 2}
+3. {Passo 3}
 
-{Passo 1}
-{Passo 2}
-{Passo 3}
-ESTRUTURAS DE DADOS
 
-(Estrutura 1)
+### ESTRUTURAS DE DADOS
+**(Estrutura 1)**
+1. {Passo 1}
+2. {Passo 2}
+3. {Passo 3}
 
-{Passo 1}
-{Passo 2}
-{Passo 3}
-REGRAS DE NEGÓCIO
+
+### REGRAS DE NEGÓCIO
 
 (RN1) (Regra de Negócio)
+
